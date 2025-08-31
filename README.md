@@ -1,6 +1,6 @@
 # Pygas
 
-**Pygas** is a planned Python binding for [Pegas](https://github.com/yourusername/pegas), the high-performance asynchronous PostgreSQL client.  
+**Pygas** is a planned Python binding for [Pegas](https://github.com/megorit/pegas), the high-performance asynchronous PostgreSQL client.  
 
 > **Note:** Pygas is currently a planned project and not yet in active development. This repository exists to reserve the name and prepare for future expansion.
 
